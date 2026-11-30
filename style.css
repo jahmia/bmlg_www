@@ -94,6 +94,10 @@ button { color: inherit; }
 .work-title .journey-rail > span:last-child { color: var(--mist); }
 .group-copy { display: grid; grid-template-columns: 1.12fr .75fr; align-items: end; gap: 10%; margin: 31px 0 72px; }
 .group-description p { margin: 0 0 14px; color: #536868; font-size: 15px; line-height: 1.8; }
+.purpose-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8%; margin-bottom: 58px; border-top: 1px solid var(--rule); }
+.purpose-row article { padding: 20px 20px 0 0; }
+.purpose-row h3 { margin: 14px 0 7px; font-size: 17px; font-weight: 600; }
+.purpose-row p { max-width: 470px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
 .inline-link { display: inline-flex; align-items: center; gap: 17px; margin-top: 7px; padding-bottom: 5px; border-bottom: 1px solid var(--ocean); color: var(--ocean); font-size: 13px; transition: gap .2s; }
 .inline-link:hover { gap: 24px; }
 .inline-link .icon { width: 18px; height: 18px; }
@@ -237,6 +241,9 @@ a.row-arrow:hover { background: var(--night); color: var(--sand); }
   .group-copy { display: block; margin: 26px 0 39px; }
   .group-description { margin-top: 22px; }
   .group-description p { font-size: 15px; }
+  .purpose-row { grid-template-columns: 1fr; gap: 0; margin-bottom: 38px; }
+  .purpose-row article { padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .purpose-row h3 { margin-top: 9px; }
   .values-row { grid-template-columns: 1fr; }
   .values-row article { display: grid; grid-template-columns: 30px 1fr; align-items: baseline; gap: 4px 10px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
   .value-number { grid-row: span 2; }

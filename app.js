@@ -11,7 +11,7 @@ const copy = {
     homeTitle: 'BMLG Group | Real estate, built with purpose',
     privacyTitle: 'Privacy | BMLG Group',
     termsTitle: 'Terms of Use | BMLG Group',
-    homeDescription: 'BMLG Group connects real estate ownership, property operations and building services across New Brunswick.',
+    homeDescription: 'Discover BMLG Group’s mission, vision and values, and get in touch as a tenant or investor in New Brunswick.',
     privacyDescription: 'How BMLG Group collects, uses, discloses, and safeguards personal information.',
     termsDescription: 'Terms of use for the websites and digital services of BMLG Group.',
     formSent: 'Your email app should open with the message ready to send.'
@@ -23,7 +23,7 @@ const copy = {
     homeTitle: 'BMLG Group | L’immobilier, avec intention',
     privacyTitle: 'Confidentialité | BMLG Group',
     termsTitle: 'Conditions d’utilisation du service | BMLG Group',
-    homeDescription: 'BMLG Group réunit détention immobilière, gestion locative et services aux immeubles au New Brunswick.',
+    homeDescription: 'Découvrez la mission, la vision et les valeurs de BMLG Group, et contactez-nous comme locataire ou investisseur au New Brunswick.',
     privacyDescription: 'Comment BMLG Group recueille, utilise, divulgue et protège les renseignements personnels.',
     termsDescription: 'Conditions d’utilisation des sites Web et services numériques de BMLG Group.',
     formSent: 'Votre application de courriel devrait s’ouvrir avec le message prêt à envoyer.'
