@@ -15,8 +15,7 @@ The website serves three main groups:
 ## Content
 Create content using professional, trustworthy tone that reflects rigor, long-term vision, and responsibility from company details in about.txt.
 It will have 4 pages. Each pages bottom have links to others pages.
-
-### 1- Home Page
+Use the favicon.png and logo.png### 1- Home Page
 - A hero section, title:"Build mindfully, last generation" with video background (../media/Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4)
 - Contact form
 
