@@ -17,11 +17,11 @@ Create content using professional, trustworthy tone that reflects rigor, long-te
 It will have 4 pages. Each pages bottom have links to others pages.
 
 ### 1- Home Page
-- A hero section, title:"Build mindfully, last generation" with video background (Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4)
+- A hero section, title:"Build mindfully, last generation" with video background (media/Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4)
 - Contact form
 
 ### 2- Who we are
-A hero section wit video backgound (homepage_hero_image_for_a_mindful_construction.mp4)
+A hero section wit video backgound (media/homepage_hero_image_for_a_mindful_construction.mp4)
 It presents the company
 - Strucuture (Property, Service Construction, Solider Memorial)
 - Mission
