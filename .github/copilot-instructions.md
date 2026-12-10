@@ -1,31 +1,49 @@
-# BMLG Group site
+# BMLG Group Website Project
 
-## Architecture
+## Project Overview
+This the website for  BMLG Group, a Canadian real estate company that owns, manages, and maintains properties through three subsidiaries: BMLG Property Inc., BMLG Services Inc., and BMLG Soldier Memorial Inc.
 
-The site is static HTML, CSS and vanilla JavaScript; there is no package manager, framework, backend, or form service. `index.html` is the bilingual company site. `privacy-policy.html` and `terms-of-service.html` are separate legal pages, sharing the masthead, footer styles, language control, and `app.js`. Visual building illustrations are inline SVG; do not add image-host dependencies unless the privacy notice is updated to describe them.
+## Goals
+The site should present bmlg, build credibility. The main call to action is “Let's talk” for investor or tenant.
 
-The French company profile in `about.txt` is the factual source for the group, subsidiary, service, and project copy. It describes BMLG Property Inc. as wholly owned, BMLG Services Inc.'s operational and project expertise, and BMLG Soldier Memorial Inc.'s 34-unit building with Immo Alliance as a 40% partner.
+## Target Audience
+The website serves three main groups:
+- **Tenants:** people looking for rental housing.
+- **Partners:** investors and co-developers interested in collaborating on real estate projects.
+- **Clients:** property owners or managers who need services such as property management, renovation, or maintenance.
 
-## Local checks
+## Content
+Create content using professional, trustworthy tone that reflects rigor, long-term vision, and responsibility from company details in about.txt.
+It will have 4 pages. Each pages bottom have links to others pages.
+Use the favicon.png and logo.png### 1- Home Page
+- A hero section, title:"Build mindfully, last generation" with video background (../media/Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4)
+- Contact form
 
-No build, lint, or automated test commands are defined. Check JavaScript syntax with:
+### 2- Who we are
+A hero section wit video backgound (../media/homepage_hero_image_for_a_mindful_construction.mp4)
+It presents the company
+- Strucuture (Property Inc, Service Construction Inc, Solider Memorial Inc)
+- Mission
+- Vision
+- Value
 
-```sh
-node --check app.js
-```
+### 3- Terms of services
+use ../input/terms.txt
 
-Serve the site from the repository root:
+### 4- Privacy Policy
+use ../input/policy.txt
 
-```sh
-python3 -m http.server 8000
-```
+## Brand and style:
+Brand colors are on [this palette](https://coolors.co/4169e1-468189-77aca2-9dbebb-f4e9cd).
 
-Use the Playwright MCP configured in `.vscode/mcp.json` for focused checks of the homepage and both legal pages. Cover English/French switching, mobile navigation, legal-page links, and the contact form's mailto behavior. The form opens a prefilled email; it does not submit to a server.
+Here are similar favorites sites desing:
+- immoalliances.ca/
+- mak.be/
 
-## Cross-file conventions
+## Technical requirements
+- Set up three connected files: index.html, style.css, and app.js.
+- Fully responsive for mobile and desktop, fast loading, accessible (proper contrast and alt text), with SEO basics (meta titles, descriptions, headings). - Language: English (default) and French.
+- Keep in mind that places like "New Brunswick" doesn't have to be translated
 
-- Each translatable text node uses matching `data-en` and `data-fr` attributes. `app.js` swaps these as HTML, so preserve intentional inline markup in attribute values or keep translated text separate from links and other nested elements.
-- The language choice is persisted as `bmlg-language` in local storage. The shared script also sets page title and description based on the legal page body class (`legal-privacy` or `legal-terms`).
-- Keep form field IDs and names aligned with the `FormData` reads in `app.js`; valid submission builds a localized `mailto:contact@bmlggroup.com` draft.
-- Mobile navigation state is coordinated by `aria-expanded`, the `.is-open` class on `.site-nav`, and `body.menu-open`; keep the Escape-key and navigation-link close behaviors intact.
-- Shared layout and responsive styles live in `style.css`. Its breakpoints are 1000px and 680px, and reduced-motion preferences disable smooth scrolling and transitions.
+## Output
+- Provide connected files: index.html, style.css, and app.js. Overwrite if existing.
