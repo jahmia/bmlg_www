@@ -22,7 +22,7 @@ Use the favicon.png and logo.png### 1- Home Page
 ### 2- Who we are
 A hero section wit video backgound (../media/homepage_hero_image_for_a_mindful_construction.mp4)
 It presents the company
-- Strucuture (Property, Service Construction, Solider Memorial)
+- Strucuture (Property Inc, Service Construction Inc, Solider Memorial Inc)
 - Mission
 - Vision
 - Value
