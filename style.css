@@ -232,9 +232,9 @@ textarea { min-height: 150px; resize: vertical; }
 }
 
 .site-footer { background: var(--ink); color: var(--white); padding: 48px 0 24px; }
-.footer-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 40px; }
+.footer-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; }
 .footer-grid .brand img { background: var(--white); padding: 8px; border-radius: 6px; }
-.footer-links { display: grid; }
+.footer-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
 .footer-links a { padding-inline: 0; }
 .footer-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .footer-actions button {
@@ -357,7 +357,10 @@ textarea { min-height: 150px; resize: vertical; }
   left: 50%;
   top: 24px;
   transform: translateX(-50%);
-  width: min(240px, 34vw);
+  width: 18vw;
+  max-width: 230px;
+  height: auto;
+  aspect-ratio: 505 / 193;
   filter: drop-shadow(0 8px 18px rgba(15, 23, 42, 0.35));
 }
 
@@ -421,7 +424,7 @@ textarea { min-height: 150px; resize: vertical; }
 
 @media (max-width: 620px) {
   .home-page .hero__brand {
-    width: min(190px, 52vw);
+    width: min(52vw, 170px);
   }
 
   .home-page .hero__language {
