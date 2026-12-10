@@ -1,49 +1,281 @@
-# BMLG Group Website Project
+# BMLG Group — Website Development Instructions
 
-## Project Overview
-This the website for  BMLG Group, a Canadian real estate company that owns, manages, and maintains properties through three subsidiaries: BMLG Property Inc., BMLG Services Inc., and BMLG Soldier Memorial Inc.
+## 1. Project Context
 
-## Goals
-The site should present bmlg, build credibility. The main call to action is “Let's talk” for investor or tenant.
+Develop a professional corporate website for **BMLG Group**, a Canadian real estate company focused on property ownership, management, development, construction, and maintenance.
 
-## Target Audience
-The website serves three main groups:
-- **Tenants:** people looking for rental housing.
-- **Partners:** investors and co-developers interested in collaborating on real estate projects.
-- **Clients:** property owners or managers who need services such as property management, renovation, or maintenance.
+The group operates through three subsidiaries:
 
-## Content
-Create content using professional, trustworthy tone that reflects rigor, long-term vision, and responsibility from company details in about.txt.
-It will have 4 pages. Each pages bottom have links to others pages.
-Use the favicon.png and logo.png### 1- Home Page
-- A hero section, title:"Build mindfully, last generation" with video background (../media/Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4)
-- Contact form
+- BMLG Property Inc.
+- BMLG Services Inc.
+- BMLG Soldier Memorial Inc.
 
-### 2- Who we are
-A hero section wit video backgound (../media/homepage_hero_image_for_a_mindful_construction.mp4)
-It presents the company
-- Strucuture (Property Inc, Service Construction Inc, Solider Memorial Inc)
-- Mission
-- Vision
-- Value
+Use `about.txt` as the primary source of truth for company information, subsidiary names, activities, history, mission, vision, and values.
 
-### 3- Terms of services
-use ../input/terms.txt
+Do not invent company facts, statistics, achievements, certifications, projects, addresses, or testimonials.
 
-### 4- Privacy Policy
-use ../input/policy.txt
+If information is missing, use neutral wording rather than fabricating details.
 
-## Brand and style:
-Brand colors are on [this palette](https://coolors.co/4169e1-468189-77aca2-9dbebb-f4e9cd).
+## 2. Business Objectives
 
-Here are similar favorites sites desing:
-- immoalliances.ca/
-- mak.be/
+The website must:
 
-## Technical requirements
-- Set up three connected files: index.html, style.css, and app.js.
-- Fully responsive for mobile and desktop, fast loading, accessible (proper contrast and alt text), with SEO basics (meta titles, descriptions, headings). - Language: English (default) and French.
-- Keep in mind that places like "New Brunswick" doesn't have to be translated
+- Establish BMLG Group's credibility and professional identity.
+- Communicate its business structure and capabilities.
+- Present the group as reliable, responsible, and focused on long-term value.
+- Attract prospective tenants, investors, development partners, and property management clients.
+- Encourage visitors to initiate contact.
 
-## Output
-- Provide connected files: index.html, style.css, and app.js. Overwrite if existing.
+**Primary CTA:** "Let's talk"
+
+The CTA should be visible and accessible throughout the website.
+
+## 3. Target Audiences
+
+Address three distinct audiences:
+
+1. **Tenants:** People looking for rental housing.
+2. **Partners:** Investors, developers, and potential collaborators interested in real estate opportunities.
+3. **Clients:** Property owners and managers seeking property management, construction, renovation, and maintenance services.
+
+Make sure the content communicates relevant value to each audience without making the website feel like three unrelated businesses.
+
+## 4. Website Structure
+
+Create four distinct pages.
+
+### Page 1 — Home
+
+- Hero section with the headline: "Build mindfully, last generations."
+- Use the video background on the entire width:
+  `../media/Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4`
+- Clear supporting message explaining what BMLG Group does.
+- Prominent "Let's talk" CTA.
+- Brief introduction to the group and its subsidiaries.
+- Sections highlighting its business activities and values.
+- Contact form with appropriate validation.
+- Footer with links to all four pages.
+
+### Page 2 — Who We Are
+
+- Hero section using:
+  `../media/homepage_hero_image_for_a_mindful_construction.mp4`
+- Company introduction.
+- Group structure and subsidiary descriptions.
+- Mission.
+- Vision.
+- Core values.
+
+Use `about.txt` to develop authentic, professional content.
+
+### Page 3 — Terms of Service
+
+Use `../input/terms.txt` as the authoritative source.
+
+- Preserve the meaning and completeness of the original content.
+- Structure the document for readability.
+- Use clear headings, paragraphs, and lists.
+- Do not invent additional legal clauses.
+
+### Page 4 — Privacy Policy
+
+Use `../input/policy.txt` as the authoritative source.
+
+- Preserve the meaning and completeness of the original content.
+- Structure the document for readability.
+- Use clear headings, paragraphs, and lists.
+- Do not invent privacy practices or data-handling commitments.
+
+All four pages must have consistent navigation and footer links.
+
+## 5. Brand Identity and Visual Direction
+
+### Color palette
+
+Use the official palette:
+
+https://coolors.co/4169e1-468189-77aca2-9dbebb-f4e9cd
+
+Colors:
+- #4169E1
+- #468189
+- #77ACA2
+- #9DBEBB
+- #F4E9CD
+
+Use these colors consistently. Establish a clear hierarchy between primary, secondary, background, and accent colors.
+
+### Brand assets
+
+Use the existing:
+- `favicon.png`
+- `logo.png`
+
+Do not recreate, distort, or replace these assets.
+
+### Design references
+
+Use these websites for design inspiration:
+
+- https://immoalliances.ca/
+- https://mak.be/
+
+Study their visual presentation, typography, spacing, navigation, imagery, and overall user experience.
+
+Do not copy their layouts directly.
+
+### Desired visual identity
+
+The website should feel:
+
+- Premium and contemporary.
+- Professional and trustworthy.
+- Minimalist, elegant, and spacious.
+- Architecture and real-estate oriented.
+- Human-centered rather than overly corporate.
+
+Prioritize strong typography, high-quality imagery, generous whitespace, subtle animations, and clear visual hierarchy.
+
+Avoid generic corporate templates, excessive gradients, unnecessary decorative elements, and overly rounded UI components.
+
+## 6. Languages
+
+The website must support:
+
+- English (default).
+- French.
+
+Requirements:
+
+- Provide an accessible language switcher.
+- Translate all navigation, buttons, labels, headings, and website content.
+- Translate legal pages accurately without changing their meaning.
+- Keep proper nouns, company names, and geographical names such as "New Brunswick" unchanged where appropriate.
+- Never translate company names or registered legal entity names.
+- Avoid mixing English and French within the same language view.
+
+## 7. Technical Requirements
+
+Use vanilla HTML5, CSS3, and JavaScript.
+
+No frontend frameworks or build tools unless absolutely necessary.
+
+### Architecture
+
+Use separate HTML pages for the four website pages, with shared CSS and JavaScript:
+
+- `index.html`
+- `who-we-are.html`
+- `terms-of-service.html`
+- `privacy-policy.html`
+- `style.css`
+- `app.js`
+
+All pages must reuse the same navigation, footer, typography, color system, and interactive components.
+
+### Responsive design
+
+Ensure excellent rendering on:
+
+- Mobile phones.
+- Tablets.
+- Desktop screens.
+- Large displays.
+
+Use a mobile-first approach.
+
+### Performance
+
+- Optimize video backgrounds and media loading.
+- Use appropriate video fallbacks.
+- Lazy-load non-critical images.
+- Avoid unnecessary JavaScript.
+- Prevent layout shifts.
+- Respect reduced-motion preferences.
+- Keep the website lightweight and fast.
+
+### Accessibility
+
+Follow WCAG 2.2 AA principles where applicable.
+
+Include:
+- Semantic HTML.
+- Accessible navigation.
+- Proper heading hierarchy.
+- Descriptive alt text.
+- Sufficient color contrast.
+- Keyboard accessibility.
+- Visible focus states.
+- Proper form labels and error messages.
+
+### SEO
+
+Implement:
+- Page-specific title and meta description.
+- Semantic heading structure.
+- Open Graph metadata.
+- Canonical URL placeholders where appropriate.
+- Descriptive image alt attributes.
+- Appropriate language metadata.
+- `hreflang` support where applicable.
+
+## 8. Contact Form
+
+Create a professional contact form with:
+
+- Full name.
+- Email address.
+- Subject or inquiry type.
+- Message.
+
+Provide client-side validation and clear success/error feedback.
+
+Do not simulate a successful message delivery if no backend or email service is configured.
+
+Keep the submission integration straightforward for future backend or email-service implementation.
+
+## 9. Development Workflow
+
+Before implementation:
+
+1. Inspect the existing project structure.
+2. Read `about.txt`, `terms.txt`, and `policy.txt`.
+3. Inspect the available images, videos, logo, and favicon.
+4. Review the existing implementation before overwriting files.
+5. Identify missing information or inconsistencies.
+
+During implementation:
+
+- Reuse existing assets and project conventions.
+- Keep HTML, CSS, and JavaScript separated.
+- Write clean, maintainable, reusable code.
+- Avoid unnecessary dependencies.
+- Do not introduce placeholder business information.
+
+After implementation:
+
+- Verify all navigation links.
+- Verify language switching on every page.
+- Test mobile and desktop layouts.
+- Test contact form validation.
+- Check video and image paths.
+- Check browser console for errors.
+- Verify accessibility basics and SEO metadata.
+
+## 10. Definition of Done
+
+The project is complete when:
+
+- All four pages are implemented.
+- English and French versions are functional.
+- Branding is consistent across pages.
+- Navigation and footer links work correctly.
+- Contact form validation works.
+- All provided assets are correctly integrated.
+- Responsive layouts work properly.
+- No invented business or legal information exists.
+- No broken links or obvious console errors remain.
+
+Deliver the complete, connected project files. Overwrite existing files when necessary, while preserving unrelated project assets.
+
+At the end, provide a concise summary of implemented features, modified files, and any remaining configuration requirements.
