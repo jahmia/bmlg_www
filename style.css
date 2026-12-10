@@ -75,6 +75,7 @@ p { margin: 0 0 1.15rem; }
 .skip-link:focus { top: 16px; }
 
 .site-header {
+  display: none;
   position: relative;
   z-index: 50;
   background: rgba(244, 233, 205, 0.96);
@@ -235,6 +236,7 @@ textarea { min-height: 150px; resize: vertical; }
 .footer-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; }
 .footer-grid .brand img { background: var(--white); padding: 8px; border-radius: 6px; }
 .footer-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.footer-links__column { display: grid; align-content: start; }
 .footer-links a { padding-inline: 0; }
 .footer-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .footer-actions button {
