@@ -7,7 +7,7 @@ Develop a professional corporate website for **BMLG Group**, a Canadian real est
 The group operates through three subsidiaries:
 
 - BMLG Property Inc.
-- BMLG Services Inc.
+- BMLG Constuction Inc.
 - BMLG Soldier Memorial Inc.
 
 Use `about.txt` as the primary source of truth for company information, subsidiary names, activities, history, mission, vision, and values.
@@ -42,51 +42,24 @@ Make sure the content communicates relevant value to each audience without makin
 
 ## 4. Website Structure
 
-Create four distinct pages.
+Create four logical pages, each with English and French versions.
+Use consistent navigation, an accessible English/French switcher, and footer links to all four pages.
+Use separate localized documents (eight language-specific page files) sharing style.css and app.js.
 
-### Page 1 — Home
+### 1. Home
+a full width video hero (`media/Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4`) with headline "Build mindfully, last generations.", a concise explanation of the group, and a visible “Let’s talk” link. Follow with three audience-oriented entry points, the group’s capabilities and values, then a contact section
 
-- Hero section with the headline: "Build mindfully, last generations."
-- Use the video background on the entire width:
-  `../media/Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4`
-- Clear supporting message explaining what BMLG Group does.
-- Prominent "Let's talk" CTA.
-- Brief introduction to the group and its subsidiaries.
-- Sections highlighting its business activities and values.
-- Contact form with appropriate validation.
-- Footer with links to all four pages.
+### 2. Who We Are
+Who We Are: full-width-construction-video hero(`media/homepage_hero_image_for_a_mindful_construction.mp4`); company introduction; subsidiary structure and source-supported descriptions; mission, vision, and values.
+Use `input/about.txt` to develop authentic, professional content.
 
-### Page 2 — Who We Are
+### 3. Terms of Service:
+readable headings, paragraphs, and lists mapped to the supplied text, retaining its meaning and calling out unresolved legal placeholders for correction.
+Use `input/terms.txt` as the authoritative source.
 
-- Hero section using:
-  `../media/homepage_hero_image_for_a_mindful_construction.mp4`
-- Company introduction.
-- Group structure and subsidiary descriptions.
-- Mission.
-- Vision.
-- Core values.
+### 4. Privacy Policy:
+same readable legal-page treatment, using input/terms.txt without implying.
 
-Use `about.txt` to develop authentic, professional content.
-
-### Page 3 — Terms of Service
-
-Use `../input/terms.txt` as the authoritative source.
-
-- Preserve the meaning and completeness of the original content.
-- Structure the document for readability.
-- Use clear headings, paragraphs, and lists.
-- Do not invent additional legal clauses.
-
-### Page 4 — Privacy Policy
-
-Use `../input/policy.txt` as the authoritative source.
-
-- Preserve the meaning and completeness of the original content.
-- Structure the document for readability.
-- Use clear headings, paragraphs, and lists.
-- Do not invent privacy practices or data-handling commitments.
-
-All four pages must have consistent navigation and footer links.
 
 ## 5. Brand Identity and Visual Direction
 
@@ -113,30 +86,28 @@ Use the existing:
 
 Do not recreate, distort, or replace these assets.
 
+Use same police as the logo for the titles
+
 ### Design references
 
 Use these websites for design inspiration:
 
 - https://immoalliances.ca/
-- https://mak.be/
 
-Study their visual presentation, typography, spacing, navigation, imagery, and overall user experience.
+Study the visual presentation, typography, spacing, navigation, imagery, and overall user experience.
 
-Do not copy their layouts directly.
+Do not copy the layouts directly.
 
-### Desired visual identity
+### Design and technical direction
 
-The website should feel:
+Use a spacious, editorial real-estate aesthetic: Manrope typography, restrained headings, generous spacing, a simple desktop navigation and compact mobile menu. Use the supplied palette with cream and dark text as primary surfaces; reserve the brighter colors for accents and test actual text/background pairings for WCAG contrast. Keep the existing logo undistorted on a light surface.
 
-- Premium and contemporary.
-- Professional and trustworthy.
-- Minimalist, elegant, and spacious.
-- Architecture and real-estate oriented.
-- Human-centered rather than overly corporate.
+production domain: bmlggroup.com
 
-Prioritize strong typography, high-quality imagery, generous whitespace, subtle animations, and clear visual hierarchy.
+Use semantic HTML and shared CSS/JS, with minimal JavaScript for navigation and form feedback.
+Lazy-load non-critical photos; serve hero video muted, full-width, and only where appropriate, with a poster/image fallback and reduced-motion behavior. Add page-specific metadata, language attributes, canonical-domain values, and hreflang links once localized routes are confirmed.
 
-Avoid generic corporate templates, excessive gradients, unnecessary decorative elements, and overly rounded UI components.
+The contact form can validate name, email, inquiry type, and message to propertymanagement@bmlggroup.com
 
 ## 6. Languages
 
