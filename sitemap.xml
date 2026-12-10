@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bmlggroup.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/"/>
+  </url>
+  <url>
+    <loc>https://bmlggroup.com/who-we-are.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/who-we-are.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/qui-nous-sommes.html"/>
+  </url>
+  <url>
+    <loc>https://bmlggroup.com/terms-of-service.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/terms-of-service.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/conditions-dutilisation.html"/>
+  </url>
+  <url>
+    <loc>https://bmlggroup.com/privacy-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/politique-de-confidentialite.html"/>
+  </url>
+  <url>
+    <loc>https://bmlggroup.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/"/>
+  </url>
+  <url>
+    <loc>https://bmlggroup.com/fr/qui-nous-sommes.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/qui-nous-sommes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/who-we-are.html"/>
+  </url>
+  <url>
+    <loc>https://bmlggroup.com/fr/conditions-dutilisation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/conditions-dutilisation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/terms-of-service.html"/>
+  </url>
+  <url>
+    <loc>https://bmlggroup.com/fr/politique-de-confidentialite.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/politique-de-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/privacy-policy.html"/>
+  </url>
+</urlset>
