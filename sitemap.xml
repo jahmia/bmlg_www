@@ -22,6 +22,11 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/politique-de-confidentialite.html"/>
   </url>
   <url>
+    <loc>https://bmlggroup.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/contact.html"/>
+  </url>
+  <url>
     <loc>https://bmlggroup.com/fr/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/"/>
@@ -40,5 +45,10 @@
     <loc>https://bmlggroup.com/fr/politique-de-confidentialite.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/politique-de-confidentialite.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://bmlggroup.com/fr/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bmlggroup.com/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bmlggroup.com/contact.html"/>
   </url>
 </urlset>

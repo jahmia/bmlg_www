@@ -33,160 +33,20 @@
   }
   </script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="BMLG Group home"><img src="logo.png" width="505" height="193" alt="BMLG Group"></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" data-menu-toggle aria-label="Open menu">Menu</button>
-      <nav class="main-nav" id="main-navigation" aria-label="Main navigation" data-main-nav>
-        <div class="nav-links">
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="who-we-are.html">Who We Are</a>
-          <a href="terms-of-service.html">Terms</a>
-          <a href="privacy-policy.html">Privacy</a>
-        </div>
-        <div class="language-switcher" aria-label="Language">
-          <a href="index.html" lang="en" aria-current="true">EN</a>
-          <a href="fr/index.html" lang="fr">FR</a>
-        </div>
-        <a class="button" href="#contact">Let's talk</a>
-      </nav>
-    </div>
-  </header>
-
   <main id="main-content">
     <section class="hero" aria-labelledby="hero-title">
       <video class="hero__fallback" data-hero-video autoplay muted loop playsinline preload="none" poster="media/sunlit_scandinavian_living_space.png">
         <source src="media/Photorealistic_homepage_hero_image_for_a_mindful_apartment_rent.mp4" type="video/mp4">
       </video>
+      <a class="hero__brand" href="index.html" aria-label="BMLG Group home"><img src="logo.png" width="505" height="193" alt="BMLG Group"></a>
+      <nav class="hero__language" aria-label="Language">
+        <a href="index.html" lang="en" aria-current="true">EN</a>
+        <a href="fr/index.html" lang="fr">FR</a>
+      </nav>
       <div class="container hero__content">
-        <p class="eyebrow">BMLG Group · New Brunswick</p>
         <h1 id="hero-title">Build mindfully, last generations.</h1>
-        <p>BMLG Group brings property ownership, management, development, construction and maintenance together under one clear, responsible approach.</p>
-        <div class="hero__actions"><a class="button button--light" href="#contact">Let's talk</a></div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="audiences-title">
-      <div class="container">
-        <p class="eyebrow">One group, three perspectives</p>
-        <h2 id="audiences-title">How can we work together?</h2>
-        <div class="grid audience-grid">
-          <article class="card">
-            <h3>Tenants</h3>
-            <p>Learn about the places BMLG manages and initiate a conversation about properties and residential services.</p>
-            <a href="#contact">Talk to our team</a>
-          </article>
-          <article class="card card--teal">
-            <h3>Partners</h3>
-            <p>Explore responsible real estate opportunities with investors and development partners in New Brunswick.</p>
-            <a href="#contact">Start a partnership conversation</a>
-          </article>
-          <article class="card card--dark">
-            <h3>Property owners and clients</h3>
-            <p>Discuss property management, renovations, maintenance, project coordination and asset improvement.</p>
-            <a href="#contact">Discuss your needs</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--white" aria-labelledby="capabilities-title">
-      <div class="container split">
-        <div>
-          <p class="eyebrow">Our capabilities</p>
-          <h2 id="capabilities-title">From long-term ownership to daily care</h2>
-          <p>Our group connects the disciplines needed to create, manage and maintain durable real estate assets.</p>
-        </div>
-        <div class="grid capabilities-grid">
-          <article class="card"><h3>Property ownership</h3><p>A long-term perspective focused on building and managing sustainable property value.</p></article>
-          <article class="card"><h3>Property and tenant management</h3><p>Management that supports both property operations and the people who live or work within them.</p></article>
-          <article class="card"><h3>Construction and renovation</h3><p>Project coordination, major renovations and work designed to improve real estate assets.</p></article>
-          <article class="card"><h3>Maintenance and optimization</h3><p>Ongoing care, maintenance planning and operational improvements for property value.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="values-title">
-      <div class="container">
-        <p class="eyebrow">What guides us</p>
-        <h2 id="values-title">Rigour, responsibility and lasting value</h2>
-        <div class="grid values-grid">
-          <article class="card"><h3>Integrity</h3><p>Acting with honesty and transparency.</p></article>
-          <article class="card"><h3>Engagement</h3><p>Investing fully in tenants, partners and clients.</p></article>
-          <article class="card"><h3>Durability</h3><p>Building and managing places intended to last.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--teal" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-layout">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h2 id="contact-title">Let's build together</h2>
-          <p>Tell us about your rental, partnership or property-management needs.</p>
-          <div class="contact-details">
-            <a href="mailto:propertymanagement@bmlggroup.com">propertymanagement@bmlggroup.com</a>
-            <a href="tel:+15067176617">506-717-6617</a>
-          </div>
-        </div>
-        <form class="contact-form" data-contact-form novalidate
-          data-required-text="This field is required."
-          data-required-consent="Please confirm this choice."
-          data-invalid-email="Enter a valid email address."
-          data-error-status="Please correct the highlighted fields."
-          data-mailto-status="Opening your email application."
-          data-subject-prefix="BMLG website inquiry: "
-          data-name-label="Full name" data-email-label="Email" data-phone-label="Phone"
-          data-inquiry-label="Inquiry type" data-sms-label="SMS consent"
-          data-message-label="Message" data-yes-label="Yes" data-no-label="No">
-          <div class="form-grid">
-            <div class="field">
-              <label for="name">Full name</label>
-              <input id="name" name="name" autocomplete="name" required aria-describedby="name-error">
-              <p class="error" id="name-error"></p>
-            </div>
-            <div class="field">
-              <label for="email">Email address</label>
-              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
-              <p class="error" id="email-error"></p>
-            </div>
-            <div class="field">
-              <label for="phone">Phone number <span>(optional)</span></label>
-              <input id="phone" name="phone" type="tel" autocomplete="tel">
-              <p class="error" id="phone-error"></p>
-            </div>
-            <div class="field">
-              <label for="inquiry">Inquiry type</label>
-              <select id="inquiry" name="inquiry" required aria-describedby="inquiry-error">
-                <option value="">Choose an inquiry type</option>
-                <option>Tenant</option>
-                <option>Partner</option>
-                <option>Property owner or client</option>
-                <option>General inquiry</option>
-              </select>
-              <p class="error" id="inquiry-error"></p>
-            </div>
-            <div class="field field--full">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
-              <p class="error" id="message-error"></p>
-            </div>
-          </div>
-          <div class="check-row field">
-            <input id="privacy" name="privacy" type="checkbox" required aria-describedby="privacy-error">
-            <label for="privacy">I agree that BMLG Group may use the information submitted to respond to this inquiry.</label>
-            <p class="error" id="privacy-error"></p>
-          </div>
-          <div class="check-row field">
-            <input id="sms" name="sms" type="checkbox" aria-describedby="sms-help">
-            <label for="sms">I consent to optional SMS communications. Reply STOP to opt out or HELP for assistance.</label>
-            <p class="error" id="sms-help"></p>
-          </div>
-          <button class="button" type="submit">Open email application</button>
-          <p class="form-status" data-form-status aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>
@@ -198,6 +58,7 @@
         <nav aria-label="English pages" class="footer-links">
           <a href="index.html">Home</a><a href="who-we-are.html">Who We Are</a>
           <a href="terms-of-service.html">Terms of Service</a><a href="privacy-policy.html">Privacy Policy</a>
+          <a href="contact.html">Contact</a>
         </nav>
         <nav aria-label="French pages" class="footer-links">
           <a href="fr/index.html" lang="fr">Accueil</a><a href="fr/qui-nous-sommes.html" lang="fr">Qui sommes-nous</a>
