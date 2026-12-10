@@ -165,30 +165,29 @@ Use a mobile-first approach.
 - Respect reduced-motion preferences.
 - Keep the website lightweight and fast.
 
-### Accessibility
 
-Follow WCAG 2.2 AA principles where applicable.
+### Accessibility and SEO
 
-Include:
-- Semantic HTML.
-- Accessible navigation.
-- Proper heading hierarchy.
-- Descriptive alt text.
-- Sufficient color contrast.
-- Keyboard accessibility.
-- Visible focus states.
-- Proper form labels and error messages.
+• Test every text/background pair with WCAG AA contrast, not just the approximate palette review.
+• Use visible keyboard focus states and 44×44 px minimum touch targets.
+• Supply meaningful image alternatives; decorative images may use empty alt attributes.
+• Avoid any color-only status or error indicator.
+• Associate form errors with fields using aria-describedby and aria-live.
+• Create unique English/French page titles and descriptions.
+• Add og:locale, og:locale:alternate, canonical URLs, and hreflang links.
+• Define search-friendly URLs and ensure the language switcher exposes crawlable links.
+• Add JSON-LD organization data only for facts explicitly confirmed by BMLG
 
-### SEO
+Performance and media
 
-Implement:
-- Page-specific title and meta description.
-- Semantic heading structure.
-- Open Graph metadata.
-- Canonical URL placeholders where appropriate.
-- Descriptive image alt attributes.
-- Appropriate language metadata.
-- `hreflang` support where applicable.
+• Autoplay only muted, inline, noncritical hero videos.
+• Preload neither hero video by default; use appropriate poster fallbacks.
+• Reuse poster images rather than loading both videos on every page.
+• Pause or replace video when prefers-reduced-motion is enabled.
+• Add loading="lazy" and explicit dimensions to noncritical images.
+• Consider converting the 9–10 MB MP4 files to lighter WebM and lower-bitrate MP4 variants if source quality permits.
+• Preload only the primary Manrope Latin subset.
+• Avoid analytics or third-party scripts until providers and cookie consent requirements are confirmed.
 
 ## 8. Contact Form
 
@@ -200,10 +199,8 @@ Create a professional contact form with:
 - Message.
 
 Provide client-side validation and clear success/error feedback.
-
-Do not simulate a successful message delivery if no backend or email service is configured.
-
-Keep the submission integration straightforward for future backend or email-service implementation.
+There is no backend or email service configured.
+Use direct email (mailto)
 
 ## 9. Development Workflow
 
