@@ -4,7 +4,8 @@
 
 The following decisions were confirmed interactively on December 10, 2026:
 
-1. Use `/fr/...` route folders for the French version.
+1. Use English words for every default-route filename: `index.html`, `who-we-are.html`, `terms-of-service.html`, and `privacy-policy.html`.
+   Keep `/fr/...` route folders for the French translated version. French routes must use French words, for example `/fr/index.html`, `/fr/qui-nous-sommes.html`, `/fr/conditions-dutilisation.html`, and `/fr/politique-de-confidentialite.html`.
 2. Publicly state that BMLG Soldier Memorial Inc. holds a residential portfolio developed with Immo Alliance, as supplied in `input/about.txt`.
 3. Treat the capabilities described in `input/terms.txt` and `input/policy.txt` as available for implementation.
 4. Display only the confirmed phone and email contact details; do not add a mailing address.
