@@ -1,5 +1,20 @@
 # BMLG Group — Website Development Instructions
 
+## Confirmed Project Assumptions
+
+The following decisions were confirmed interactively on December 10, 2026:
+
+1. Use `/fr/...` route folders for the French version.
+2. Publicly state that BMLG Soldier Memorial Inc. holds a residential portfolio developed with Immo Alliance, as supplied in `input/about.txt`.
+3. Treat the capabilities described in `input/terms.txt` and `input/policy.txt` as available for implementation.
+4. Display only the confirmed phone and email contact details; do not add a mailing address.
+5. Implement the contact form using `mailto:` submission.
+6. Prepare or implement SMS and cookie consent-related functionality.
+7. Translate the Terms of Service and Privacy Policy into French and request legal review of the translations and publication copy.
+8. Present the Immo Alliance relationship in text only; do not add a logo or public link.
+9. Name Bruce Michaël Lagacé Gallant publicly as the founder and principal shareholder.
+10. Use the supplied website media assets.
+
 ## 1. Project Context
 
 Develop a professional corporate website for **BMLG Group**, a Canadian real estate company focused on property ownership, management, development, construction, and maintenance.
@@ -188,6 +203,21 @@ Performance and media
 • Consider converting the 9–10 MB MP4 files to lighter WebM and lower-bitrate MP4 variants if source quality permits.
 • Preload only the primary Manrope Latin subset.
 • Avoid analytics or third-party scripts until providers and cookie consent requirements are confirmed.
+
+### Full-Width Hero Video Requirements
+
+Apply these requirements to both the Home and Who We Are hero videos:
+The video must occupy 100% of the browser viewport width (100vw), extending edge-to-edge from the left to the right edge of the screen.
+The video must not be constrained by a centered content container, max-width, horizontal margins, or parent padding.
+The video must use width: 100%, height: 100%, and object-fit: cover.
+The hero section must span the entire viewport width, with no visible gaps, borders, or whitespace on either side.
+Maintain a visually balanced crop across desktop, tablet, and mobile screen sizes.
+Overlay the hero headline and CTA directly over the video, ensuring sufficient contrast and readability.
+Keep text content within a separate, responsive inner container so that text remains properly aligned and readable without restricting the video width.
+The video must be muted, autoplay where supported, and loop continuously.
+Provide a poster-image fallback and respect prefers-reduced-motion.
+Prevent horizontal scrolling caused by viewport-width calculations.
+Important: Full-width applies to the video background itself, not necessarily to the headline, text, or CTA content.
 
 ## 8. Contact Form
 
