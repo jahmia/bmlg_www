@@ -52,7 +52,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section--teal { background: var(--teal-light); }
 .eyebrow {
   margin: 0 0 10px;
-  color: var(--teal-dark);
+  color: var(--teal-light);
   font-size: 0.82rem;
   font-weight: 800;
   letter-spacing: 0.14em;
