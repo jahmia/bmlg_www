@@ -83,14 +83,14 @@ same readable legal-page treatment, using input/terms.txt without implying.
 
 Use the official palette:
 
-https://coolors.co/4169e1-468189-77aca2-9dbebb-f4e9cd
+<!-- https://coolors.co/4169e1-468189-77aca2-9dbebb-f4e9cd -->
+<!-- https://coolors.co/4169e1-c0e0de-162521 -->
+https://coolors.co/4169E1-e4dfda-48a9a6
 
 Colors:
 - #4169E1
-- #468189
-- #77ACA2
-- #9DBEBB
-- #F4E9CD
+- #e4dfda
+- #48a9a6
 
 Use these colors consistently. Establish a clear hierarchy between primary, secondary, background, and accent colors.
 
