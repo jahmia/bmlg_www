@@ -39,8 +39,7 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
-body.menu-open,
-body.dialog-open { overflow: hidden; }
+body.menu-open { overflow: hidden; }
 img, video { max-width: 100%; display: block; }
 a { color: inherit; }
 button, input, select, textarea { font: inherit; }
@@ -144,6 +143,11 @@ p { margin: 0 0 1.15rem; }
   background: var(--teal-dark);
   color: var(--white);
 }
+.hero--full-height {
+  min-height: 100vh;
+  min-height: 100dvh;
+  align-items: center;
+}
 .hero video,
 .hero__fallback {
   position: absolute;
@@ -238,54 +242,7 @@ textarea { min-height: 150px; resize: vertical; }
 .footer-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
 .footer-links__column { display: grid; align-content: start; }
 .footer-links a { padding-inline: 0; }
-.footer-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0; }
-.footer-actions button {
-  min-height: 44px;
-  border: 0;
-  background: transparent;
-  color: var(--white);
-  text-decoration: underline;
-  cursor: pointer;
-}
 .copyright { margin-top: 36px; border-top: 1px solid rgba(255,255,255,.22); padding-top: 18px; font-size: 0.88rem; }
-
-.consent-banner {
-  position: fixed;
-  z-index: 80;
-  left: 16px;
-  right: 16px;
-  bottom: 16px;
-  max-width: 720px;
-  margin-inline: auto;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 20px;
-  background: var(--white);
-  box-shadow: var(--shadow);
-}
-.consent-banner[hidden] { display: none; }
-.consent-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.consent-dialog {
-  width: min(calc(100% - 32px), 620px);
-  border: 0;
-  border-radius: 16px;
-  padding: 0;
-  color: var(--ink);
-  background: var(--white);
-  box-shadow: var(--shadow);
-}
-.consent-dialog::backdrop { background: rgba(22,37,33,.72); }
-.dialog-inner { padding: 24px; }
-.dialog-header { display: flex; justify-content: space-between; gap: 16px; align-items: start; }
-.dialog-header h2 { font-size: 1.75rem; }
-.dialog-close {
-  width: 44px;
-  height: 44px;
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-  background: var(--white);
-  cursor: pointer;
-}
 
 @media (max-width: 920px) {
   .menu-toggle { display: inline-grid; place-items: center; }
@@ -336,7 +293,6 @@ textarea { min-height: 150px; resize: vertical; }
   .field--full { grid-column: auto; }
   .card { padding: 24px; }
   .contact-form { padding: 20px; }
-  .consent-actions .button { width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
